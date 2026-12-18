@@ -1492,3 +1492,22 @@ Description: PAM module that delegates authentication (including 2FA) to an Auth
  Ships with the pam_authelia.so C shim and the pam_authelia Go helper invoked
  over a stdin/stdout pipe protocol.
 
+Package: pam_authelia
+Architecture: arm64
+Version: 0.2.0-1
+Priority: optional
+Section: admin
+Maintainer: Authelia Team <team@authelia.com>
+Installed-Size: 6613
+Provides: pam_authelia
+Filename: pool/main/dists/stable/pam_authelia_0.2.0-1_arm64.deb
+Size: 2818104
+MD5sum: 3d8479c0cd8a62d86007690fa259175b
+SHA1: d1e9cb18d1b1210b42922e62359504ec05d9e0d7
+SHA256: c2c84dedda2bd9424b4e532233ccc8deda44329de528044fd26f24d81fe5ec0d
+SHA512: 5995fa57b9dd76456d3c6ce939be9612ed606b76b297cd19a84bfdb66e126a5af385f845c5eced4092d8a21943fbad17ff1aa5057ebf49a121f22e29dfeffc30
+Homepage: https://www.authelia.com
+Description: PAM module that delegates authentication (including 2FA) to an Authelia server.
+ Ships with the pam_authelia.so C shim and the pam_authelia Go helper invoked
+ over a stdin/stdout pipe protocol.
+
